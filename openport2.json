@@ -1,0 +1,9 @@
+{
+  "NAME": "OpenPort 2.0",
+  "VENDOR": "Tactrix Inc.",
+  "FUNCTION_LIB": "~/.passthru/libj2534_openport2.so",
+  "CAN": true,
+  "ISO15765": true,
+  "ISO9141": true,
+  "ISO14230": true
+}
