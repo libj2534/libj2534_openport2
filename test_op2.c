@@ -1,6 +1,6 @@
 /* SPDX-License-Identifier: Apache-2.0
  *
- * Smoke test for linux_openport2. With no hardware it must fail cleanly at
+ * Smoke test for libj2534_openport2. With no hardware it must fail cleanly at
  * PassThruOpen with ERR_DEVICE_NOT_CONNECTED (not crash); with an OpenPort 2.0
  * attached it prints firmware version and battery voltage, then optionally
  * sniffs CAN if you pass a baud rate.

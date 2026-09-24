@@ -81,7 +81,7 @@ So every command ends with a sequence number that wraps `1..0xFFFF`, and the
 device **echoes it back** in the reply. That echo is how a reply is matched to
 its request. (The `j2534/` libusb project omits the seq and relies on scanning
 for `aro\r\n`; it works only because the parser tolerates the extra/absent
-trailing token. The DLL genuinely uses it, so `linux_openport2` does too.)
+trailing token. The DLL genuinely uses it, so `libj2534_openport2` does too.)
 
 ### Replies
 
@@ -162,7 +162,7 @@ Both were settled by disassembly, not guesswork:
 - `atx` enters the bootloader and the following commands erase/rewrite flash.
   Never send it.
 
-## 5. What `linux_openport2` does with this
+## 5. What `libj2534_openport2` does with this
 
 It speaks exactly this protocol over `/dev/ttyACM*` (found via
 `/dev/serial/by-id/usb-Tactrix_OpenPort_2.0_*-if00`), using sequence numbers

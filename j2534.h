@@ -1,12 +1,12 @@
 /* SPDX-License-Identifier: Apache-2.0
  *
- * SAE J2534-1 v04.04 interface for linux_openport2.
+ * SAE J2534-1 v04.04 interface for libj2534_openport2.
  *
  * ABI: every J2534 "unsigned long" is 32 bits (uint32_t), as on Windows and as
  * the ~/.passthru drivers (e.g. mongoose) use. Plain cdecl exports.
  */
-#ifndef LINUX_OPENPORT2_J2534_H
-#define LINUX_OPENPORT2_J2534_H
+#ifndef LIBJ2534_OPENPORT2_J2534_H
+#define LIBJ2534_OPENPORT2_J2534_H
 
 #include <stdint.h>
 

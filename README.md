@@ -1,4 +1,4 @@
-# linux_openport2
+# libj2534_openport2
 
 A native **Linux** [SAE J2534-1](https://en.wikipedia.org/wiki/SAE_J2534) v04.04
 PassThru driver for the **Tactrix OpenPort 2.0** (`USB\VID_0403&PID_CC4D`),

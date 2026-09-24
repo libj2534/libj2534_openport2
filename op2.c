@@ -1,6 +1,6 @@
 /* SPDX-License-Identifier: Apache-2.0
  *
- * linux_openport2 - a native Linux SAE J2534-1 v04.04 driver for the
+ * libj2534_openport2 - a native Linux SAE J2534-1 v04.04 driver for the
  * Tactrix OpenPort 2.0 (USB VID 0403 PID CC4D).
  *
  * Transport: the OP2 exposes a USB CDC-ACM interface, which the Linux
@@ -439,7 +439,7 @@ static int read_token(op2_dev *d, op2_reply *rep, PASSTHRU_MSG *msg, uint32_t ti
         unsigned char len, payload[OP2_LINE_MAX];
         uint32_t proto = (uint32_t)(c - '0');
         if (rd_byte(d, deadline, &len) <= 0) return TOK_NONE;
-        if (len < 9 || len > sizeof(payload)) return TOK_NONE;
+        if (len < 9) return TOK_NONE;  /* len is u8, payload holds 512 */
         if (rd_exact(d, deadline, payload, len) <= 0) return TOK_NONE;
         if (msg) {
             uint32_t datalen = (uint32_t)len - 9;

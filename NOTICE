@@ -1,4 +1,4 @@
-linux_openport2 — a native Linux J2534 pass-thru driver for the Tactrix OpenPort 2.0
+libj2534_openport2 — a native Linux J2534 pass-thru driver for the Tactrix OpenPort 2.0
 Copyright 2026 CMS DriveTech AB, Sweden
 
 Licensed under the Apache License, Version 2.0 (the "License"); you may not use

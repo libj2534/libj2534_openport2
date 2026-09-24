@@ -1,5 +1,5 @@
 CFLAGS ?= -O2 -g -Wall -Wextra
-CFLAGS += -fPIC -pthread
+CFLAGS += -fPIC -pthread -Wno-format-truncation  # snprintf truncation in op2.c is deliberate
 
 LIB = libj2534_openport2.so
 
