@@ -5,7 +5,7 @@ PassThru driver for the **Tactrix OpenPort 2.0** (`USB\VID_0403&PID_CC4D`),
 written in plain C.
 
 The vendor ships a Windows-only stack (a 2014 kernel driver plus a packed
-`op20pt32.dll`) and has no Linux support. This is a clean-room reimplementation
+`op20pt32.dll`) and has no Linux support. This is an independent implementation
 that makes the cable work with J2534 applications on Linux — verified logging a
 live Saab Trionic 7 ECU through [txlogger](https://github.com/roffe/txlogger).
 
@@ -146,7 +146,7 @@ or ⛔ above, and for protocols other than CAN/ISO15765. Include an
 
 Apache-2.0 — see [LICENSE](LICENSE) and [NOTICE](NOTICE).
 
-**Not affiliated with Tactrix.** This is an independent, clean-room
+**Not affiliated with Tactrix.** This is an independent
 interoperability project. "Tactrix" and "OpenPort" are used only nominatively,
 to state which hardware the driver is compatible with; no vendor code or
 binaries are included.

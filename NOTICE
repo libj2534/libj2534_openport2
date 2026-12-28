@@ -7,7 +7,7 @@ License in the LICENSE file or at http://www.apache.org/licenses/LICENSE-2.0
 
 ---
 
-This project is an independent, clean-room implementation produced for
+This project is an independent implementation produced for
 interoperability: it lets OpenPort 2.0 hardware work with standard SAE J2534
 applications on Linux, where the vendor provides no driver at all.
 
